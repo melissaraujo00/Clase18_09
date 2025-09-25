@@ -1,0 +1,39 @@
+﻿@model IEnumerable<Clase18_09.Models.LogCorreo>
+
+<h2>Auditoría de Log de Correos</h2>
+
+<p>Aquí podrás ver los registros de Cambio de correo.</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Id Cliente</th>
+            <th>Correo Anterior</th>
+            <th>Correo Nuevo</th>
+            <th>Fecha</th>
+
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null)
+        {
+            foreach (var l in Model)
+            {
+                <tr>
+                    <td>@l.cliente_id</td>
+                    <td>@l.correo_anterior</td>
+                    <td>@l.correo_nuevo</td>
+                    <td>@l.fecha</td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="4" class="text-center">No hay registros de auditoría</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-controller="Clientes" asp-action="Index" class="btn btn-secondary">Volver a lista de clientes</a>

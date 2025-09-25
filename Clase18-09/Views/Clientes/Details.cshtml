@@ -1,0 +1,15 @@
+﻿﻿
+@model Clase18_09.Models.Cliente
+
+<h2>Detalles del Cliente</h2>
+
+<ul class="list-group">
+    <li class="list-group-item"><strong>Nombre:</strong> @Model.nombre</li>
+    <li class="list-group-item"><strong>DUI:</strong> @Model.dui</li>
+    <li class="list-group-item"><strong>Correo:</strong> @Model.correo</li>
+    <li class="list-group-item"><strong>Teléfono:</strong> @Model.telefono</li>
+    <li class="list-group-item"><strong>Dirección:</strong> @Model.direccion</li>
+    <li class="list-group-item"><strong>Fecha Venta:</strong> @Model.fecha_venta</li>
+</ul>
+
+<a asp-action="Index" class="btn btn-secondary mt-3">Volver</a>
